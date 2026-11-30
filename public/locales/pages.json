@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "Alle": "All",
+      "Alle Aufträge sind erledigt — Zeit für Rechnungen und Lager.": "All orders are completed — time for invoices and inventory.",
+      "Alle Teile ausreichend auf Lager.": "All parts sufficiently in stock.",
+      "Auftrag annehmen": "Accept order",
+      "Aufträge von": "Orders from",
+      "Bei diesen Fahrzeugen wird der Termin eng: {0}.": "Deadline is tight for these vehicles: {0}.",
+      "Beim Termin wird es eng: {0}.": "Deadline is tight: {0}.",
+      "Bestand {0}": "Stock {0}",
+      "Fertigmelden": "Mark as completed",
+      "HU bald fällig": "Vehicle inspection due soon",
+      "Heute": "Today",
+      "In den nächsten 60 Tagen ist keine HU fällig.": "No vehicle inspection due in the next 60 days.",
+      "In der Werkstatt: {0} — alle Termine im Plan.": "In the workshop: {0} — all deadlines on schedule.",
+      "Keine offenen Rechnungen — alles bezahlt.": "No open invoices — everything paid.",
+      "Mechaniker": "Mechanic",
+      "Nimm den ersten Auftrag an — dann läuft hier alles zusammen.": "Accept your first order — then everything comes together here.",
+      "Offene Rechnungen": "Open invoices",
+      "Ohne Mechaniker": "No mechanic assigned",
+      "Rechnung erstellen": "Create invoice",
+      "Rechnungen offen": "Invoices open",
+      "Teile unter Mindestbestand": "Parts below minimum stock",
+      "Termin eng / überfällig": "Deadline tight / overdue",
+      "Zahlung erfassen": "Record payment",
+      "Zahlungseingang erfassen": "Record payment received",
+      "in {0} Tagen": "in {0} days",
+      "{0} ist fertig, aber noch nicht abgerechnet.": "{0} is finished but not yet invoiced.",
+      "{0} sind fertig, aber noch nicht abgerechnet.": "{0} are finished but not yet invoiced.",
+      "Überfällig": "Overdue"
+    }
+  },
+  "v": 1
+}

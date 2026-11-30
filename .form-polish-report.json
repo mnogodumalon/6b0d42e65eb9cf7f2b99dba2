@@ -1,0 +1,65 @@
+{
+  "entities": {
+    "Kunden": {
+      "placeholders_set": 9,
+      "defaults_keys": [
+        "kundentyp"
+      ],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten ohne numerische Felder, daher keine Formeln."
+    },
+    "Mitarbeiter": {
+      "placeholders_set": 4,
+      "defaults_keys": [
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da Mitarbeiter reine Stammdaten ohne Datums- oder Mengenbezug sind; der Status startet als Aktiv."
+    },
+    "Teilebestand": {
+      "placeholders_set": 8,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formeln, da reine Artikelstammdaten ohne Datumspaar, Menge-mal-Preis-Kette oder applookup; Preise und Bestände werden direkt erfasst."
+    },
+    "Fahrzeuge": {
+      "placeholders_set": 8,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Fahrzeug-Stammdaten ohne Preis- oder Mengenkette, daher keine Formeln."
+    },
+    "Aufträge": {
+      "placeholders_set": 8,
+      "defaults_keys": [
+        "annahmedatum",
+        "fertigstellungstermin",
+        "status"
+      ],
+      "computed_keys": [
+        "_auftrag_dauer_tage"
+      ],
+      "reason": "Annahmedatum und Fertigstellungstermin bilden ein Datumspaar, daher wird die Dauer in Tagen als virtuelles Feld berechnet; es gibt kein Gesamtpreisfeld und keine Mengenangabe für den Stundensatz."
+    },
+    "Positionen": {
+      "placeholders_set": 8,
+      "defaults_keys": [
+        "menge",
+        "positionstyp"
+      ],
+      "computed_keys": [],
+      "reason": "Gesamtpreis ergibt sich aus Menge mal Einzelpreis, während Dauer oder Stundensatz eine Fallunterscheidung nach Positionstyp bräuchten und daher entfallen."
+    },
+    "Rechnungen": {
+      "placeholders_set": 9,
+      "defaults_keys": [
+        "rechnungsdatum",
+        "faelligkeit",
+        "status"
+      ],
+      "computed_keys": [
+        "bruttobetrag"
+      ],
+      "reason": "Der Bruttobetrag ergibt sich aus Netto plus MwSt (beides Euro-Beträge); über applookup ist kein Preis erreichbar, daher keine weitere Formel."
+    }
+  }
+}
