@@ -20,6 +20,7 @@
 import type { ComponentType } from 'react';
 
 // <custom:intent-imports>
+import { IconCircleCheck, IconFileInvoice, IconCash } from '@tabler/icons-react';
 // </custom:intent-imports>
 
 export interface IntentLink {
@@ -42,6 +43,9 @@ export interface IntentLink {
 
 export const INTENTS: IntentLink[] = [
   // <custom:intents>
+  { path: '/intents/auftrag-fertigmelden', label: { de: 'Auftrag fertigmelden', en: 'Mark job done' }, icon: IconCircleCheck, description: 'Laufenden Auftrag auf fertig setzen' },
+  { path: '/intents/rechnung-erstellen', label: { de: 'Rechnung erstellen', en: 'Create invoice' }, icon: IconFileInvoice, description: 'Aus einem fertigen Auftrag die Rechnung erstellen' },
+  { path: '/intents/zahlung-erfassen', label: { de: 'Zahlungseingang erfassen', en: 'Record payment' }, icon: IconCash, description: 'Offene Rechnung als bezahlt markieren' },
   // </custom:intents>
 ];
 
@@ -52,7 +56,7 @@ export const INTENTS: IntentLink[] = [
  * purpose — a scaffold update resets it to false (self-healing if Phase 2
  * never ran).
  */
-export const INTENTS_PENDING = true;
+export const INTENTS_PENDING = false;
 
 /**
  * When the Phase-1 bundle was deployed (ISO, set by the service together with
